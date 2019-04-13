@@ -107,7 +107,7 @@ Output:
 "{"week":45,"month":7}"
 ```
 Example 3: Example replacer, as an array
-```javascript
+
 If replacer is an array, the array's values indicate the names of the properties in the object that should be included in the resulting JSON string.
 ```javascript
 var foo = {foundation: 'Mozilla', model: 'box', week: 45, transport: 'car', month: 7};
@@ -119,9 +119,6 @@ Output:
 ```
 Example 4: The space argument example.
 The space argument may be used to control spacing in the final string.
-
-* If it is a number, successive levels in the stringification will each be indented by this many space characters (up to 10).
-* If it is a string, successive levels will be indented by this string (or the first ten characters of it).
 
 ```javascript
 JSON.stringify({ a: 2 }, null, ' ');
@@ -143,6 +140,6 @@ Output:
 	"dos": 2
 }
 ```
-# References
+# 3. References
 1. https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/JSON/stringify
 2. https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/JSON/parse
