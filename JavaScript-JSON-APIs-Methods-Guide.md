@@ -89,7 +89,7 @@ Output:
 {"firstName":"Ramesh","lastName":"Fadatare","emailId":"ramesh@gmail.com","age":29}
 ```
 
-Example 2: Example replacer, as a function
+Example 2: replacer argument example, as a function
 ```javascript
 function replacer(key, value) {
   // Filtering out properties
@@ -106,7 +106,7 @@ Output:
 ```
 "{"week":45,"month":7}"
 ```
-Example 3: Example replacer, as an array
+Example 3: replacer argument example, as an array
 
 If replacer is an array, the array's values indicate the names of the properties in the object that should be included in the resulting JSON string.
 ```javascript
