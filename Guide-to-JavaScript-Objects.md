@@ -57,7 +57,7 @@ Output:
 ```
 Ramesh Fadatare
 ```
-### Deleting Properties
+## Deleting Properties
 The delete keyword deletes a property from an object:
 ```javascript
 var user = {
