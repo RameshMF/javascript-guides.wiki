@@ -269,3 +269,5 @@ Object.setPrototypeOf(Dog.prototype, Animal);
 let d = new Dog('Mitzie');
 d.speak(); // Mitzie makes a noise.
 ```
+# References
+* https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Classes
