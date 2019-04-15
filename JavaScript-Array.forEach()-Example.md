@@ -12,7 +12,7 @@ arr.forEach(function callback(currentValue [, index [, array]]) {
 2. thisArg (Optional) - Value to use as this when executing the callback.
 # Examples
 ## Example 1: Simple Array.forEach() Example
-```java
+```javascript
     var progLangs = ['Java', 'C', 'C++', 'PHP', 'Python'];
     progLangs.forEach(element => {
         console.log(element);
