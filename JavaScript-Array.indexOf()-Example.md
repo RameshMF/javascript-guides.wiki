@@ -24,7 +24,7 @@ Output:
 3
 4
 ```
-## The following example uses indexOf() to locate values in an array
+## Locate values in an array using indexOf() method
 ```javascript
 var array = [2, 9, 9];
 console.log(array.indexOf(2));     
