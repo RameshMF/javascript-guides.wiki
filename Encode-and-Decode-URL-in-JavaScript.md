@@ -23,7 +23,7 @@ These 2 methods differ in which characters they do encode.
 
 ## Encode URL using encodeURI() function example
 ```javascript
-var uri = 'https://mozilla.org/?x=шеллы';
+var uri = 'https://javaguides.net/?x=шеллы';
 var encoded = encodeURI(uri);
 console.log(encoded);
 try {
@@ -34,8 +34,8 @@ try {
 ```
 Output:
 ```
-https://mozilla.org/?x=%D1%88%D0%B5%D0%BB%D0%BB%D1%8B
-https://mozilla.org/?x=шеллы
+https://javaguides.net/?x=%D1%88%D0%B5%D0%BB%D0%BB%D1%8B
+https://javaguides.net/?x=шеллы
 ```
 ## Encode URL Component using encodeURIComponent() function
 ```javascript
