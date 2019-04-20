@@ -7,7 +7,7 @@ arr.push(element1[, ...[, elementN]])
 elementN - The elements to add to the end of the array.
 
 # Examples
-Example 1: Simple Array.push() method example
+## Example 1: Simple Array.push() method example
 ```javascript
 var animals = ['pigs', 'goats', 'sheep'];
 console.log(animals.push('cows'));
