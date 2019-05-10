@@ -31,9 +31,9 @@ A lightweight JavaScript date library for parsing, validating, manipulating, and
 # 5. Sugar - https://sugarjs.com/
 Sugar is a Javascript utility library for working with native objects.
 
-GitHub link - https://github.com/andrewplummer/Sugar
-Documentation - https://github.com/andrewplummer/Sugar#documentation
-Website - https://sugarjs.com/
+* GitHub link - https://github.com/andrewplummer/Sugar
+* Documentation - https://github.com/andrewplummer/Sugar#documentation
+* Website - https://sugarjs.com/
 
 # 6. Lazy - http://danieltao.com/lazy.js/
 
