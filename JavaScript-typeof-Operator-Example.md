@@ -71,6 +71,8 @@ typeof function() {} === 'function';
 typeof class C {} === 'function';
 typeof Math.sin === 'function';
 ```
+# typeof Operator with Object Pproperties
+
 typeof works also on object properties.
 Let's create a user object with the following properties in it:
 ```javascript
