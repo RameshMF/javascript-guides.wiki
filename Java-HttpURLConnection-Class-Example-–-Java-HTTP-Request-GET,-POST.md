@@ -70,7 +70,7 @@ In this example, we use HttpURLConnection class to send an HTTP POST request to 
 To test POST http request, I am using a sample project from login-jsp-jdbc-mysql-tutorial because it has a login form with POST HTTP method. I have deployed it on my localhost tomcat server.
 
 Here is a complete Java program to send Http Post request:
-```
+```java
 package net.javaguides.network;
 
 import java.io.BufferedReader;
@@ -127,3 +127,4 @@ public class HttpURLConnectionExample {
     }
 }
 ```
+Note: If you have to send GET/POST requests over HTTPS protocol, then all you need is to use javax.net.ssl.HttpsURLConnection instead of java.net.HttpURLConnection. Rest all the steps will be the same as above, HttpsURLConnection will take care of SSL handshake and encryption.
