@@ -60,7 +60,7 @@ The following rules are applied in the conversion:
 * The plus sign "+" is converted into aspace character "   " . 
 * A sequence of the form "%xy" will be treated as representing a byte where xy is the two-digit hexadecimal representation of the 8 bits. Then, all substrings that contain one or more of these byte sequences consecutively will be replaced by the character(s) whose encoding would result in those consecutive bytes. The encoding scheme used to decode these characters may be specified, or if unspecified, the default encoding of the platform will be used.
 
-# # URLDecoder Class Example
+# URLDecoder Class Example
 URLDecoder class provides decode() method which decodes an application/x-www-form-urlencoded string using a specific encoding scheme.
 
 The below program demonstrate the usage of the decode() method:
