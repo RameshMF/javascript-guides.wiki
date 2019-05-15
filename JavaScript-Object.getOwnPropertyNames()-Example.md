@@ -3,6 +3,7 @@ The Object.getOwnPropertyNames() method returns an array of all properties (incl
 # Syntax
 ```javascript
 Object.getOwnPropertyNames(obj)
+```
 ### Parameters
 obj - The object whose enumerable and non-enumerable properties are to be returned.
 ### Return value
