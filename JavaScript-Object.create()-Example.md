@@ -5,8 +5,8 @@ The Object.create() method creates a new object, using an existing object as the
 Object.create(proto, [propertiesObject])
 ```
 
-proto - The object which should be the prototype of the newly-created object.
-propertiesObject (Optional) - If specified and not undefined, an object whose enumerable own properties (that is, those properties defined upon itself and not enumerable properties along its prototype chain) specify property descriptors to be added to the newly-created object, with the corresponding property names. These properties correspond to the second argument of Object.defineProperties().
+* proto - The object which should be the prototype of the newly-created object.
+* propertiesObject (Optional) - If specified and not undefined, an object whose enumerable own properties (that is, those properties defined upon itself and not enumerable properties along its prototype chain) specify property descriptors to be added to the newly-created object, with the corresponding property names. These properties correspond to the second argument of Object.defineProperties().
 
 # Examples
 Let's demonstrate use of Object.create() method which creates an object which has a specified prototype and optionally contains specified properties as well (e.g Object.create( prototype, optionalDescriptorObjects )).
