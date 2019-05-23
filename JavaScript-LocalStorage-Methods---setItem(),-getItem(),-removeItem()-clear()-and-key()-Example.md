@@ -1,7 +1,7 @@
 LocalStorage is a type of web storage that allows Javascript websites and apps to store and access data right in the browser with no expiration date. This means the data stored in the browser will persist even after the browser window has been closed. The localStorage property is read-only.
 
 # Tip - Coding in Browser
-Let's demonstrate how to see data stored in the web browser using the localStorage property.
+Let's demonstrate how to store and view data stored in the web browser using the localStorage property. Let's code directly in a browser.
 
 1. Enter some domain in the web browser, for example - "https://www.javaguides.net/".
 2. Inspect web page and go to console.
@@ -50,7 +50,7 @@ localStorage.clear();
 ```
 Syntax for Key() Method:
 ```javascript
-var KeyName = window.localStorage.key(index);
+var KeyName = localStorage.key(index);
 ```
 Let's demonstrate each method with example.
 # localStorage.setItem() Method
