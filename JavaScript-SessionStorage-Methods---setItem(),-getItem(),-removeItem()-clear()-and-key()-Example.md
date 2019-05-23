@@ -79,8 +79,9 @@ The getItem() method allows you to access the data stored in the browser’s ses
 It accepts only one parameter which is the key and returns the value as a string.
 
 To retrieve the user object from the key stored above:
-
+```javascript
 sessionStorage.getItem('id');
+```
 This returns a string with value as;
 ```javascript
 "{"firstName":"Ramesh","lastName":"Fadatare"}"
