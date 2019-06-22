@@ -29,6 +29,11 @@ The JavaScript delete operator removes a property from an object; if no more ref
     
     testDeleteOperator();
 ```
+Output:
+```
+before delete user object properties -> {"firstName":"Ramesh","lastName":"Fadatare","emailId":"ramesh@gmail.com","age":29}
+after delete user object properties -> {"lastName":"Fadatare","emailId":"ramesh@gmail.com"}
+```
 # Example 2
 The following snippet gives a simple example:
 ```javascript
