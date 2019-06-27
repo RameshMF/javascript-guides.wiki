@@ -25,6 +25,7 @@ alert('Hello, World!');
 console.log('Hello, World!');
 ```
 Then, our HTML file will look similar to this:
+```html
 <!DOCTYPE html>
 <html>
    <head>
